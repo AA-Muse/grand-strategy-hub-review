@@ -1,0 +1,6 @@
+# Cuba v13 — Claude re-review (parent send via browser, review repo)
+Repo https://github.com/AA-Muse/grand-strategy-hub-review pinned commit: [PARENT INSERT HASH AFTER UPLOAD + VERIFY TREE]
+Confirm you can SEE frames-full/02,03,07a,08,09,10,11,12 (1920x1080), contact-sheet-changed-v13.jpg, contact-sheet-01-12-v13.jpg, animation-states/, and cuba-animation-0-90-v13.mp4 at that commit before verdict; no verdict from filenames. If clip not viewable in repo, say plainly and judge states/sheets only. No web search. Concise exact PASS/FIX frame-by-frame.
+Context: title 87 Cuba Explained: Why Is an Island 90 Miles From Florida Still Not Controlled by America? Thesis close enough to squeeze, too large to control. ChatGPT thumbnail/title 8.5 PASS, retention 5.8 FIX headlines applied exact on 03/07a/12. v13 rebuilds only 02,03,07a,08-12; 01/04/05/06/07 unchanged. Clip 0-90: changed headlines written on, Arrows D lanes drawn on in water, crossfades; unchanged shots zoom only disclosed.
+Previous learnings proof: PREVIOUS-LEARNINGS-PROOF.md — previous lessons continue, never reset, regressions fail; tell us any lesson broken.
+Open/not cleared: licence 03/12, S5/S6/S7, shot18 LOC, shot19 JFK, distinct views <20, B8/B9 freeze, music/final loudnorm. Exact v12 verdict text was missing from workspace (summary scope used) — flag any v12 item v13 missed.
