@@ -1,0 +1,161 @@
+{
+ "segments": [
+  {
+   "shot": "01",
+   "start_s": 0.0,
+   "dur_s": 7.354
+  },
+  {
+   "shot": "02",
+   "start_s": 6.154,
+   "dur_s": 7.581
+  },
+  {
+   "shot": "03",
+   "start_s": 12.535,
+   "dur_s": 10.309
+  },
+  {
+   "shot": "04",
+   "start_s": 21.644,
+   "dur_s": 13.726
+  },
+  {
+   "shot": "05",
+   "start_s": 34.17,
+   "dur_s": 5.555
+  },
+  {
+   "shot": "06",
+   "start_s": 38.524,
+   "dur_s": 4.69
+  },
+  {
+   "shot": "07",
+   "start_s": 42.015,
+   "dur_s": 10.036
+  },
+  {
+   "shot": "07a",
+   "start_s": 50.85,
+   "dur_s": 6.945
+  },
+  {
+   "shot": "08",
+   "start_s": 56.595,
+   "dur_s": 7.218
+  },
+  {
+   "shot": "09",
+   "start_s": 62.613,
+   "dur_s": 6.808
+  },
+  {
+   "shot": "10",
+   "start_s": 68.221,
+   "dur_s": 5.763
+  },
+  {
+   "shot": "11",
+   "start_s": 72.784,
+   "dur_s": 11.445
+  },
+  {
+   "shot": "12",
+   "start_s": 83.029,
+   "dur_s": 5.763
+  },
+  {
+   "shot": "13",
+   "start_s": 87.592,
+   "dur_s": 10.445
+  },
+  {
+   "shot": "14",
+   "start_s": 96.837,
+   "dur_s": 14.899
+  },
+  {
+   "shot": "15",
+   "start_s": 110.537,
+   "dur_s": 17.854
+  },
+  {
+   "shot": "16",
+   "start_s": 127.191,
+   "dur_s": 8.354
+  },
+  {
+   "shot": "18",
+   "start_s": 134.345,
+   "dur_s": 6.127
+  },
+  {
+   "shot": "17",
+   "start_s": 139.271,
+   "dur_s": 13.627
+  },
+  {
+   "shot": "19",
+   "start_s": 151.698,
+   "dur_s": 15.218
+  },
+  {
+   "shot": "20",
+   "start_s": 165.716,
+   "dur_s": 7.854
+  },
+  {
+   "shot": "21",
+   "start_s": 172.37,
+   "dur_s": 8.49
+  },
+  {
+   "shot": "22",
+   "start_s": 179.66,
+   "dur_s": 4.945
+  },
+  {
+   "shot": "23",
+   "start_s": 183.405,
+   "dur_s": 15.036
+  },
+  {
+   "shot": "24",
+   "start_s": 197.241,
+   "dur_s": 16.036
+  },
+  {
+   "shot": "25a",
+   "start_s": 212.076,
+   "dur_s": 9.677
+  },
+  {
+   "shot": "25",
+   "start_s": 221.753,
+   "dur_s": 9.677
+  },
+  {
+   "shot": "26",
+   "start_s": 230.23,
+   "dur_s": 8.218
+  },
+  {
+   "shot": "27",
+   "start_s": 237.248,
+   "dur_s": 21.945
+  },
+  {
+   "shot": "28",
+   "start_s": 257.993,
+   "dur_s": 28.354
+  }
+ ],
+ "total_s": 296.347,
+ "fps": 24,
+ "music": "Epic Journey - Yung Logos (YouTube Audio Library), ducked, 10s tail fade",
+ "audio_source": "rebuilt v14 recipe; shot19 VO re-recorded Magnus speed88 (build/vo-v6/s19.mp3), +0.682s, later segments shifted; loudnorm-linear+4.3dB+limiter0.72",
+ "master": "build/full-v20/cuba-full-v20.mp4 (local workspace, 80695486 bytes, md5 385e422b632c73df4ea329e4a605eda8, not in review package)",
+ "review_clip": "cuba-review-v20.mp4 960x540 with final audio (audio stream identical to v19, md5 a2884230381b2177e3f1b2b43dba154f)",
+ "v20_note": "Timings/VO/music identical to v19; only shots 12,20,23 picture changed and 21/22 video recreated native 1080p."
+}
