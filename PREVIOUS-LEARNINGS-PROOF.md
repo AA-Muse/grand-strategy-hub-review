@@ -1,22 +1,24 @@
-# Previous learnings carried — proof, never reset (hard rule)
-| Lesson | v15 proof |
+# Previous learnings carried — proof v17, never reset (hard rule)
+Only verified claims. Geography/lane checks: GEOGRAPHY-CHECKS-v17.md (automated
+NE 10m point-in-polygon, label plate centres at lon/lat, lane paths sampled).
+| Lesson | v17 proof |
 |---|---|
-| No splash, story frame1, pain <30s, answer <60s | 01 90 MILES?; 03 blackouts+thesis headline; 04 answer bars |
-| CTA after answer ~1min + end | 07a THREE SEA LANES headline + subscribe; end subscribe tail on 28 |
-| ChatGPT headlines kept | 03 CLOSE ENOUGH TO SQUEEZE. TOO BIG TO HOLD.; 07a THREE SEA LANES...; 12 GEOGRAPHICALLY CLOSE... |
-| All text written/animated, nothing pops | Plates reveal left-to-right, animation-states start/mid/end all 30 + clip |
-| Arrows D reduced-glow, drawn on, water routes | Tapered lanes draw along sea routes; heads/tails offshore; measures end-ticks no heads |
-| Every scene animated, smooth transitions | All 30 draw/write then push (camera still during draw), crossfades |
-| Real maps, licence/date/subject, NC/ND never | 11 sources map-plan-v15; historic side panels, credits whole |
-| >=20 distinct, crops don't count | 24 extents / 11 sources honest |
-| Sentence VO match | Beats per shot; 25a Venezuela / 25 Mexico split |
-| Scale true | Own px/km bars; 04 true bars; 05/06/07 measures |
-| Clean labels, no internal tags | Sheets/frames NO shot tags/slates; no S-/route/site-pin tags; captions whole, safe margins |
-| Geography exact | Audit: 01/04/08/28 FLORIDA on peninsula; 02 CUBA clear of markers; 08 lane S of Keys N of Cuba; 09 lane -86.0 channel centre; 10/11 Windward head offshore Haiti; 15 marker bay mouth; 16 dark base caption whole; 17 sea approach to bay mouth; 19 western zone visible; 21 Pico Turquino, 22 Escambray, 23 Pinar hills, 26 Havana Bay markers at named places; 24/25a/25 tanker lanes by sea around Cuba, head offshore Havana; 28 included, caption clear of scale bar |
-| Leader named | Castro 18 as named (gate disclosed) |
-| Neutrality, fuel apart | Attributed 03/25a/27; neither share nor bpd stated |
-| Exact verdicts whole | Claude v14 exact text not in workspace — flagged, parent save/pass whole |
-| Review repo confirm SEE | CLAUDE-SEND-V15 pinned-commit instruction |
-| Music/loudness -14.2 | Epic Journey YAL ducked +10s tail; measured -14.17 LUFS TP -2.30 pre-mux, final in manifest |
-| SEO tags | Title 87, tags 485 clean, 5 published cards, AI No, thumbnail v3 |
-| Regressions fail | v13/v14 headlines, thumbnail, script unchanged; palette split removed |
+| No splash, pain <30s, answer <60s | 01 90 MILES? map; 03 thesis; 04 true bars (timings-v17.json) |
+| CTA after answer + end | 07a subscribe ~0:58; 28 SUBSCRIBE pill in end still + 10s tail |
+| ChatGPT headlines | 03/07a/12 exact text kept |
+| Text written/animated | animation-states start/mid/end x30; plates reveal, lanes draw on |
+| Arrows D reduced-glow drawn | wide tapered lanes, white core + reduced gold glow + dark casing + triangular heads; 15/15 lane water checks pass. 12 dashed period route instead (historic map, stated) |
+| Every scene animated | draw/write then slow push, 0.6s crossfades; camera still during draw |
+| Real maps/licences | 8 sources (map-plan-v17.md); Sentinel notices on frames; Castro rights/res OPEN |
+| >=20 distinct honest | 22 distinct views honest count (basis in map-plan-v17.md), not 24 |
+| Sentence VO match | 07a lanes shown; 12 route shown; 20 lowland shown; 25a Venezuela / 25 Mexico split |
+| Scale true | own px/km bars; 04 bars 145/1,250 km at map scale; measures end-tick |
+| Geography exact | 45/45 label centre checks on named land/water; lanes never touch land (sampled) |
+| Relief reads | 20 pale lowland vs ranges; 21-23 hillshade + range labels; Turquino 1,974 m |
+| Clean labels/captions | no shot tags; 02 chips in water; 07/17 nothing struck through |
+| Neutrality/fuel apart | attributed plates; neither share nor bpd stated |
+| Exact verdicts whole | CLAUDE-VERDICT-V15.md + V16.md included, applied whole |
+| Music/loudness | YAL ducked + 10s tail; loudness measured on final mux (MANIFEST-v17.md) |
+| SEO | title 87, tags 485 recounted, 5 cards, AI No, thumbnail v3 unchanged |
+Open, not claimed: S5/S6/S7+freeze, Castro rights/res, JFK retrieval, B8/B9.
+19 caption/VO wording conflict flagged in README. 25 attribution not invented.
