@@ -1,54 +1,65 @@
-# Cuba v20 — Claude re-review package (NOT published)
+# Cuba v21 — Claude re-review package (NOT published)
 Repo: https://github.com/AA-Muse/grand-strategy-hub-review (parent: upload, pin commit, verify tree)
 Title 87 chars / thesis: close enough to squeeze, too large to control.
-Basis: Claude v19 FIX verdict whole (25 PASS / 5 FIX: 12, 20, 21, 22, 23;
-15+17 fixed in v19), exact text included (CLAUDE-VERDICT-V19.md; v15-v18 also
-included). No PASS claimed.
-What changed vs v19 (only the FIX items; 27 frames + 82 animation states
-byte-identical to v19 package, cmp verified — diffs are exactly frames
-12/20/23 and states 12-mid/end, 20/23 start/mid/end; 12-start identical):
-1. Shot 12 (small): "treasure route home" plate moved below the dashed line,
-   centre (1350,262) -> (1080,322), clear of arrowhead (tip ~1437,236) and
-   dashes. Havana dot, open-sea route, whole island unchanged.
-2. Shots 20+23: western-window boost removed; shading by real elevation
-   (AWS Terrain Tiles terrarium z10 DEM, SRTM-derived). Tint/hillshade only
-   where DEM >80 m, full at >=350 m, no geographic window. Guaniguanico
-   range (Organos + Rosario) raised/tan, southern plain and western tip
-   pale/flat, province borders flat (DEM has no borders). WESTERN HILLS
-   label centre on the range both shots (20: -83.55,22.70, DEM 249 m;
-   23: -82.98,22.83, DEM 343 m, was on the plain at -83.25,22.42, DEM 10 m).
-   Sampled DEM/pixel evidence in GEOGRAPHY-CHECKS-v20.md. Note: the same
-   DEM rule also deepens Escambray/Sierra Maestra shading on 20 (real
-   elevation, island-wide rule, not a west-only window).
-3. Shots 21+22 video only: native 1920x1080, no review-clip upscale.
-   Recreated from regenerated 1080p base + exact plate/marker write-on,
-   eased into the PASS 1920x1080 package frame (end state = PASS frame);
-   frames/states in package byte-identical to v19. Sharpness (Laplacian
-   variance, master frame): 21 v19 235.6 -> v20 755.5; 22 v19 234.7 ->
-   v20 753.4; neighbours 20: 1118.9, 23: 808.8. Provenance in MANIFEST.
+Basis: Claude v20 FIX verdict whole (26 PASS / 4 FIX: 20, 21, 22, 23; 12 PASS),
+exact text included (CLAUDE-VERDICT-V20.md; v15-v19 also included). No PASS claimed.
+What changed vs v20 (only the FIX items; 28 frames + 84 animation states
+byte-identical to v20 package, cmp verified — diffs are exactly frames 20/23
+and states 20/23 start/mid/end; 21/22 frames+states identical, only their
+video segments changed):
+1. Shots 21+22 video (serious regression fixed): terrain identical first
+   frame to last. Video built on the approved 1920x1080 PASS frame's own
+   map — plate/marker rectangles inpainted from the PASS frame's surrounding
+   pixels, exact plates/marker write on over that terrain, native 1920x1080.
+   No regenerated/embossed base, no melt/crossfade into the PASS frame, no
+   review-clip upscale. Motion reproduced: 1.4s plate write-on (left-to-right
+   clip, same plate_frac steps), marker appears at the same step, 1.04 slow
+   push after write-on, 0.6s crossfade in from shot 20, no 21->22 blend —
+   the same timing/motion as every other shot and as the approved animation
+   states. Not reproduced: the true terrain under the plates during
+   write-on (unknowable from the PASS frame; inpainted from its own
+   surrounding pixels, visible only inside label rectangles before each
+   plate finishes writing). Checked as Claude prescribed: frames extracted
+   from the encoded master at 0.8s and 3s into each shot, visually inspected
+   and numerically diffed vs the PASS frame outside plate/marker rectangles
+   (slow-push compensated) — numbers in MANIFEST-v21.md. Pre-encode state
+   diffs outside plates are exactly 0.0. No sharpness-score claim.
+2. Shot 20: "WESTERN HILLS" moved into the sea (-83.95,23.55) with a leader
+   line + ring to Sierra de los Organos (-83.80,22.60, DEM 306 m); western
+   relief strengthened at island scale by a stronger island-wide DEM rule
+   (blend 0 at <=40 m to 0.95 at >=210 m, was 0 at <=80 to 0.88 at >=350;
+   darker stops; hillshade gain 0.020). Flat plain (27 m) and western tip
+   (11 m) unchanged pale, caption stays true, borders flat. Sampled evidence
+   in GEOGRAPHY-CHECKS-v21.md. Terrain-tile/SRTM credit on screen.
+3. Shot 23: province border layer removed entirely — land shaded from the
+   DEM only, CC0 proxy layer not used on this shot; relief retained, plain
+   pale, no tan bands across the plain (evidence GEOGRAPHY-CHECKS-v21.md).
+   Terrain-tile/SRTM credit on screen for 20 and 23, and the full required
+   attribution block in the description text (metadata-v21.md). Credit
+   wording verified from the Tilezen joerd attribution document that the
+   AWS Terrain Tiles registry page gives as its License.
+   Soft border bands faintly on 21/22 stills: left byte-identical, as Claude
+   directed (passed before, not failed now).
 Kept identical: VO, timings, headlines, thumbnail v3, title 87 / tags 485,
-honest distinct count 22, audio stream identical to v19 (stream md5
-a2884230381b2177e3f1b2b43dba154f), -14.21 LUFS / -2.17 dBTP measured on
-v20 review clip. Duration 296.333s, same as v19.
-Listen item: machine check only (v19: Vosk STT of s19 VO file correct,
-full-mix STT failed over music, no silence gap >0.7s). No human ear was
-available; a human listen-through of the whole clip, especially the shot 19
-splice, is still owed. Audio is not cleared.
-Package: both clean contact sheets (15 cells each), frames-full/ (30,
-1920x1080), animation-states/ (start/mid/end x30), cuba-review-v20.mp4
-(960x540, final audio, <24 MB), timings-v20.json, metadata-v20.md,
-map-plan-v20.md, script-v6.md, thumbnail, verdicts v15-v19, proof, geography
-checks, manifest. Full 1080p master kept local in workspace
-(build/full-v20/cuba-full-v20.mp4; path/size/md5 in MANIFEST-v20.md).
-Build notes (flagged, not hidden): master assembled by replacing only the
-affected windows (11->12->13 and 19->20->21->22->23->24 crossfades) in the
-v19 1080p master with native-1080p rendered frames, same motion/timings,
-then one libx264 crf23 encode (workspace disk quota; v19 was crf22);
-untouched segments are v19 master frames, audio stream-copied. Shot 14
-segment therefore remains the v19 native-1080p segment; package frame/states
-byte-identical. DEM tiles were deleted after build for disk quota
-(refetchable: terrarium z10 x270-301 y443-455; mosaic method in
-build/build_v20.py).
+honest distinct count 22, audio stream identical to v20. Duration 296.333s.
+Master: rendered ONCE from source frames/segments (Claude v20 resubmit
+note) — every frame rendered fresh from the 9-state sets, one libx264 crf22
+encode, no master video decoded/re-encoded; audio stream-copied. Shot 14
+video uses the same PASS-frame method as 21/22 (regenerated Platt raster
+differs from the PASS frame; end state = PASS frame). All other regenerated
+frames/states cmp-identical to the v20 package except 20/23. Master kept
+local in workspace (build/full-v21/cuba-full-v21.mp4; size/md5/loudness in
+MANIFEST-v21.md). Review clip cuba-review-v21.mp4 960x540, <24 MB.
+Listen item: machine check only; no human ear was available; a human
+listen-through of the whole clip, especially the shot 19 splice, is still
+owed. Audio is not cleared.
+Package: both clean contact sheets (15 cells each; sheet 1 byte-identical
+to v20), frames-full/ (30, 1920x1080), animation-states/ (start/mid/end
+x30), cuba-review-v21.mp4, timings-v21.json, metadata-v21.md,
+map-plan-v21.md, script-v6.md, thumbnail, verdicts v15-v20, proof, geography
+checks, manifest.
 Open/not cleared: shot 25 named source (still unnamed, none invented),
 S5/S6/S7 primaries + freeze recheck, Castro LOC rights/resolution, JFK
 missile-map retrieval, B8/B9 freeze recheck, fuel share+bpd never together.
+Next gates if PASS: ChatGPT thumbnail/retention, open licence/source gates,
+human listen. Do not publish without gates.
