@@ -1,0 +1,162 @@
+{
+ "segments": [
+  {
+   "shot": "03",
+   "start_s": 0.0,
+   "dur_s": 9.4
+  },
+  {
+   "shot": "01",
+   "start_s": 8.2,
+   "dur_s": 7.354
+  },
+  {
+   "shot": "02",
+   "start_s": 14.354,
+   "dur_s": 7.581
+  },
+  {
+   "shot": "04",
+   "start_s": 20.735,
+   "dur_s": 13.726
+  },
+  {
+   "shot": "05",
+   "start_s": 33.261,
+   "dur_s": 5.555
+  },
+  {
+   "shot": "06",
+   "start_s": 37.615,
+   "dur_s": 4.69
+  },
+  {
+   "shot": "07",
+   "start_s": 41.106,
+   "dur_s": 10.036
+  },
+  {
+   "shot": "07a",
+   "start_s": 49.941,
+   "dur_s": 6.945
+  },
+  {
+   "shot": "08",
+   "start_s": 55.686,
+   "dur_s": 7.218
+  },
+  {
+   "shot": "09",
+   "start_s": 61.704,
+   "dur_s": 6.808
+  },
+  {
+   "shot": "10",
+   "start_s": 67.312,
+   "dur_s": 5.763
+  },
+  {
+   "shot": "11",
+   "start_s": 71.875,
+   "dur_s": 11.445
+  },
+  {
+   "shot": "12",
+   "start_s": 82.12,
+   "dur_s": 5.763
+  },
+  {
+   "shot": "13",
+   "start_s": 86.683,
+   "dur_s": 10.445
+  },
+  {
+   "shot": "14",
+   "start_s": 95.928,
+   "dur_s": 14.899
+  },
+  {
+   "shot": "15",
+   "start_s": 109.628,
+   "dur_s": 17.854
+  },
+  {
+   "shot": "16",
+   "start_s": 126.282,
+   "dur_s": 8.354
+  },
+  {
+   "shot": "18",
+   "start_s": 133.436,
+   "dur_s": 6.127
+  },
+  {
+   "shot": "17",
+   "start_s": 138.362,
+   "dur_s": 13.627
+  },
+  {
+   "shot": "19",
+   "start_s": 150.789,
+   "dur_s": 15.218
+  },
+  {
+   "shot": "20",
+   "start_s": 164.807,
+   "dur_s": 7.854
+  },
+  {
+   "shot": "21",
+   "start_s": 171.461,
+   "dur_s": 8.49
+  },
+  {
+   "shot": "22",
+   "start_s": 178.751,
+   "dur_s": 4.945
+  },
+  {
+   "shot": "23",
+   "start_s": 182.496,
+   "dur_s": 15.036
+  },
+  {
+   "shot": "24",
+   "start_s": 196.332,
+   "dur_s": 16.036
+  },
+  {
+   "shot": "25a",
+   "start_s": 211.167,
+   "dur_s": 12.13
+  },
+  {
+   "shot": "25",
+   "start_s": 223.297,
+   "dur_s": 17.396
+  },
+  {
+   "shot": "26",
+   "start_s": 239.493,
+   "dur_s": 8.218
+  },
+  {
+   "shot": "27",
+   "start_s": 246.511,
+   "dur_s": 21.945
+  },
+  {
+   "shot": "28",
+   "start_s": 267.256,
+   "dur_s": 28.354
+  }
+ ],
+ "total_s": 305.61,
+ "fps": 24,
+ "music": "Epic Journey - Yung Logos (YouTube Audio Library), ducked, 10s tail fade",
+ "audio_source": "v14 recipe; opening pain Magnus speed130 build/vo-v9/opening-pain-speed130.mp3 14w/6.447s=130.3wpm, speech ends 6.330s in file, VO at 0.4s so pain ends 6.730s, pill writes 6.80-7.55s; B8 speed81 132.2wpm unchanged; old blackout sentence b1s3 removed; loudnorm-linear + gain 1.72dB + limiter 0.68; -14.06 LUFS / -2.58 dBTP final audio, -14.06/-2.61 encoded master+review",
+ "master": "build/full-v26/cuba-full-v26.mp4 (local workspace, not in review package; size/md5 in MANIFEST-v26.md)",
+ "review_clip": "cuba-review-v26.mp4 960x540 with final audio",
+ "opening_clip": "cuba-opening-v26.mp4 first 12s 960x540",
+ "v26_note": "Claude v25 verdict FIX whole: hook re-edit (03 front, pain<=10s, pill by 10s, 01/02/04, end CTA kept), arrowhead renderer fixed 01/04/07a/08/09/10/11/17/24/25/25a/28, Guanajay 22.93N 82.69W + sea dashes/blue patches removed 19 (and opening 03 base), 23 credit 250px left, 25 grey arrow + tariff plate at days later local2.70s + March plate at By March local8.34s, LOC PDF committed, Castro credit unchanged, freeze check FREEZE-CHECK-v26.md. No PASS claimed; no publish."
+}
