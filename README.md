@@ -1,56 +1,43 @@
-# Cuba v27 — Claude re-review package (NOT published, NOT uploaded)
-Repo: https://github.com/AA-Muse/grand-strategy-hub-review (parent: upload, pin commit, verify tree)
+# Cuba v28 — Claude re-review package (NOT published, NOT uploaded to YouTube)
+Repo: https://github.com/AA-Muse/grand-strategy-hub-review (parent: pin head commit)
 Title 87 chars / thesis: close enough to squeeze, too large to control.
-Basis: Claude v26 verdict 23 Dec 2026 (CLAUDE-VERDICT-V26-2026-12-23.md,
-exact whole, in package). No PASS claimed for v27. Audio NOT cleared;
-human listen owed. Send next per Claude: fixed frames, new opening clip,
-both missing documents with contents checked — all in this package, plus
-full frames/states for every changed shot, arrowhead + base-clean zooms,
-review clip, timed clip-frames.
+Basis: Claude v27 verdict 23 Dec 2026 (CLAUDE-VERDICT-V27-SVALBARD-V1-2026-12-23.md,
+Cuba section, exact whole, in package). Claude judged head
+9eff7d4a18f43679664f0cc01c4d135f42257888 (the full hash named in the v27
+send did not exist). No PASS claimed for v28. Audio NOT cleared; human
+listen owed. Owner rendered-base-map confirmation and Castro
+residual-risk acceptance still owed. Do not publish.
 
-Changed vs v26, exactly as ruled:
-- Empty files: FREEZE-CHECK-v27.md (5,014 bytes) and
-  PREVIOUS-LEARNINGS-PROOF.md (7,259 bytes) written with real contents,
-  sizes verified; NO zero-byte file anywhere in this package
-  (find -size 0 empty; manifest sizes match tree exactly).
-- Hook: oil plate "Venezuelan and Mexican oil shipments stopped — 2026"
-  writes on as first sentence spoken (0.40-4.12s); island dims
-  (land x1.0->x0.42) as second sentence spoken (4.60-6.73s), caption
-  writes with it; subscribe pill writes 6.80-7.55s and is held FULLY
-  visible until 10.0s (opening extended +2.4s, crossfade 10.0-10.6s,
-  total 308.010s, no VO change). Opening clip cuba-opening-v27.mp4
-  (first 14s); timed proof clip-frames/03-at-*.jpg. Opening VO +0.33dB
-  to match next sentence; hook segment in master measures -14.17 LUFS
-  vs B1 first sentence -15.28 LUFS (hook not quieter). Master/review
-  -14.06 LUFS / -2.60 dBTP. Opening-clip integrated -15.07 LUFS is the
-  music-only pill hold inside a 14s clip, not voice level.
-- Highlands/base clean EVERY Map frame incl. unchanged 05/16, 07a and
-  shot 01 dash: root cause was the CC0 proxy colour ramp (inland-water
-  blue patches over Escambray, dark_line eastern smears, relief-alpha
-  sea dashes). Cuba-region land now DEM-only dark ramp (terrarium z10),
-  sea flattened, land under NE mask only. Frames cleaned: 01,02,03,04,
-  05,06,07,07a,08,09,10,11,16,19,20,21,22,23,24,25,25a,27,28 (all 23
-  Map-base shots). Zoom proof base-clean-zooms/ (01,03,05,07a,16,19,27);
-  all 30 frames on contact sheets.
-- Arrowheads: one outline around shaft+head together (all casing first,
-  then all fills), no dark neck line — 01,04,07a x3,08,09,10,11 x3,17,
-  24,25,25a,28 (16 heads). Zooms in arrowhead-zooms/.
-- 07a: "YUCATAN CHANNEL" label moved ~30px right off the arrowhead
-  (centre lon -84.55 -> -84.33 = 29.8px), still water-checked.
-- Freeze: source supports it — NYT, Jack Nicas, 16 Dec 2026, "sole
-  source of outside fuel" (exact wording). Dated attributed plate on
-  shot 27, no voice change, NO bpd figure. Full check FREEZE-CHECK-v27.md.
-- Closed items stayed closed: 19 Guanajay 22.93N 82.69W + sea dashes
-  gone, 23 credit 250px left, 25 grey stopped arrow + plate timing
-  (tariff local 2.70s, March local 8.34s), LOC PDF in package, Castro
-  credit unchanged.
+Changed vs v27, exactly as ruled:
+- Shots 21/22 re-rendered from the same DEM elevation data as 20/23
+  (relief_dem_only, AWS Terrain Tiles terrarium z10): the CC0
+  physical-map proxy layer with hard stepped province-border ridges is
+  gone. On-screen credit corrected from "Relief: CC0 physical map /
+  Natural Earth" to the terrain-tile/SRTM lines (bottom-right, same as
+  20/23); CC0 credit also removed from metadata-v28.md description.
+  Proof: frames-full/21,22 + base-clean-zooms/21,22 +
+  clip-frames/21-at-177.0s.jpg, 22-at-183.5s.jpg.
+- Shot 27 plate exact: "Dec 2026: U.S. now Cuba’s ‘sole source of
+  outside fuel’ (private sector only) — NYT, 16 Dec 2026" (private-sector
+  qualifier; government/military excluded per FREEZE-CHECK-v28.md).
+  Proof: frames-full/27 + base-clean-zooms/27-plate-zoom.jpg +
+  clip-frames/27-at-252.0s.jpg.
+- Empty FREEZE-CHECK-v26.md deleted (package and repo).
+- Proof doc corrected: "DEM-only" claim for 21/22 (false in v27, true
+  now) and "gold glow" wording (Claude sees no glow; soft amber halo
+  behind lane, no visual change) — PREVIOUS-LEARNINGS-PROOF.md.
+- Animation states pushed complete for v28 (repo states were still v26).
 
-Changed frames vs v26 (24): 01,02,03,04,05,06,07,07a,08,09,10,11,16,17,
-19,20,21,22,23,24,25,25a,27,28 — full frames + start/mid/end states for
-all 30 shots in package. Byte-identical to v26 (6, photo/historic, not
-on the cleaned base): 12,13,14,15,18,26. Distinct views 22 (honest).
-Master local build/full-v27/cuba-full-v27.mp4 (MANIFEST-v27.md);
-review clip cuba-review-v27.mp4 960x540.
-Open gates: Claude PASS on fixes, human listen, owner rendered-base-map
-confirmation (base is now DEM-shaded — judge it), Castro residual-risk
-acceptance. Do not publish.
+Kept unchanged (Claude passed): hook oil plate/dim/subscribe pill held
+fully visible to 10.0s, flat-map base clean, single-outline arrowheads,
+07a YUCATAN CHANNEL label, shots 18/19/23/25, timings (308.010s), VO,
+music. Only frames-full 21/22/27 are pushed over the v27 repo copies;
+every other frames-full file in the repo stays byte-identical to what
+Claude passed (local re-renders differ by at most a few JPEG levels from
+the rebuilt DEM mosaic rounding — see GEOGRAPHY-CHECKS-v28.md).
+Master local build/full-v28/cuba-full-v28.mp4 (MANIFEST-v28.md);
+review clip cuba-review-v28.mp4 960x540, -14.06 LUFS /
+-2.60 dBTP; opening clip cuba-opening-v28.mp4 first 14s.
+Distinct views 22 (honest). Open gates: Claude PASS on fixes, ChatGPT
+thumbnail/retention/hooks, human listen, owner rendered-base-map
+confirmation, Castro residual-risk acceptance. Do not publish.
