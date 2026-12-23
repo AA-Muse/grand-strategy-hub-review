@@ -1,5 +1,5 @@
 {
- "package": "Svalbard build-for-review frames v3 \u2014 NOT picture lock",
+ "package": "Svalbard build-for-review frames v4 \u2014 NOT picture lock",
  "frames": [
   {
    "file": "frames/shot-01-start.jpg",
@@ -306,12 +306,12 @@
    "state": "start",
    "sentence": "A treaty signed in Paris in 1920 recognised Norway's full and absolute sovereignty, on conditions. It came into force in 1925, and Svalbard became part of the Kingdom of Norway.",
    "timing": "1:17.7 Article 1 zoom establishes",
-   "note": "",
+   "note": "v4 whole-line crop, no fragments above heading",
    "size": [
     1920,
     1080
    ],
-   "bytes": 234715
+   "bytes": 241230
   },
   {
    "file": "frames/shot-09-end.jpg",
@@ -319,12 +319,12 @@
    "state": "end",
    "sentence": "A treaty signed in Paris in 1920 recognised Norway's full and absolute sovereignty, on conditions. It came into force in 1925, and Svalbard became part of the Kingdom of Norway.",
    "timing": "1:32.4 end, zoomed to Article 1",
-   "note": "",
+   "note": "v4 whole-line crop, no fragments above heading",
    "size": [
     1920,
     1080
    ],
-   "bytes": 340269
+   "bytes": 343983
   },
   {
    "file": "frames/shot-10-start.jpg",
@@ -332,12 +332,12 @@
    "state": "start",
    "sentence": "But nationals of every treaty party got equal rights to enter, fish, hunt, mine and trade. No monopoly is allowed, and all must obey local Norwegian law.",
    "timing": "1:32.4 Article 2 zoom establishes",
-   "note": "",
+   "note": "v4 whole-line crops, mid ends on whole 'suitable' line",
    "size": [
     1920,
     1080
    ],
-   "bytes": 193450
+   "bytes": 162064
   },
   {
    "file": "frames/shot-10-mid.jpg",
@@ -345,12 +345,12 @@
    "state": "mid",
    "sentence": "But nationals of every treaty party got equal rights to enter, fish, hunt, mine and trade. No monopoly is allowed, and all must obey local Norwegian law.",
    "timing": "1:39.0 Article 2 quoted text zoomed",
-   "note": "",
+   "note": "v4 whole-line crops, mid ends on whole 'suitable' line",
    "size": [
     1920,
     1080
    ],
-   "bytes": 259522
+   "bytes": 224134
   },
   {
    "file": "frames/shot-10-end.jpg",
@@ -358,12 +358,12 @@
    "state": "end",
    "sentence": "But nationals of every treaty party got equal rights to enter, fish, hunt, mine and trade. No monopoly is allowed, and all must obey local Norwegian law.",
    "timing": "1:45.7 end, zoomed to Article 3",
-   "note": "",
+   "note": "v4 whole-line crops, mid ends on whole 'suitable' line",
    "size": [
     1920,
     1080
    ],
-   "bytes": 303004
+   "bytes": 311148
   },
   {
    "file": "frames/shot-11-start.jpg",
@@ -397,12 +397,12 @@
    "state": "start",
    "sentence": "And Article 9 bars any naval base or fortification: the islands may never be used for warlike purposes. That article still matters to anyone planning military activity here.",
    "timing": "1:54.4 Article 9 zoom establishes",
-   "note": "",
+   "note": "v4 whole-line crop, no fragments above heading",
    "size": [
     1920,
     1080
    ],
-   "bytes": 201416
+   "bytes": 204878
   },
   {
    "file": "frames/shot-12-end.jpg",
@@ -410,12 +410,12 @@
    "state": "end",
    "sentence": "And Article 9 bars any naval base or fortification: the islands may never be used for warlike purposes. That article still matters to anyone planning military activity here.",
    "timing": "2:08.2 end, Article 9 only highlighted",
-   "note": "",
+   "note": "v4 whole-line crop, no fragments above heading",
    "size": [
     1920,
     1080
    ],
-   "bytes": 289683
+   "bytes": 290117
   },
   {
    "file": "frames/shot-13-start.jpg",
@@ -475,12 +475,12 @@
    "state": "start",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
    "timing": "2:23.7 start, ice texture kept, Billefjorden on fjord",
-   "note": "",
+   "note": "v4 reframed west, burnt-out ice out of shot",
    "size": [
     1920,
     1080
    ],
-   "bytes": 804088
+   "bytes": 875157
   },
   {
    "file": "frames/shot-15-mid.jpg",
@@ -488,12 +488,12 @@
    "state": "mid",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
    "timing": "2:34.0 closure-reasons plate replaces first",
-   "note": "",
+   "note": "v4 reframed west, burnt-out ice out of shot",
    "size": [
     1920,
     1080
    ],
-   "bytes": 812210
+   "bytes": 881039
   },
   {
    "file": "frames/shot-15-end.jpg",
@@ -501,12 +501,12 @@
    "state": "end",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
    "timing": "2:44.8 end, single plate, subject clear",
-   "note": "",
+   "note": "v4 reframed west, burnt-out ice out of shot",
    "size": [
     1920,
     1080
    ],
-   "bytes": 803802
+   "bytes": 875795
   },
   {
    "file": "frames/shot-16-start.jpg",
@@ -514,12 +514,12 @@
    "state": "start",
    "sentence": "Across the Barents Sea, Russia's Northern Fleet is headquartered at Severomorsk, on the Kola Peninsula. The peninsula also hosts many of Russia's strategic nuclear submarines.",
    "timing": "2:44.8 start, land lifted readable",
-   "note": "",
+   "note": "v4 sea mask outside coastline only, land untouched",
    "size": [
     1920,
     1080
    ],
-   "bytes": 532975
+   "bytes": 567518
   },
   {
    "file": "frames/shot-16-end.jpg",
@@ -527,12 +527,12 @@
    "state": "end",
    "sentence": "Across the Barents Sea, Russia's Northern Fleet is headquartered at Severomorsk, on the Kola Peninsula. The peninsula also hosts many of Russia's strategic nuclear submarines.",
    "timing": "2:57.2 end, BARENTS SEA clear of plate",
-   "note": "",
+   "note": "v4 sea mask outside coastline only, land untouched",
    "size": [
     1920,
     1080
    ],
-   "bytes": 539300
+   "bytes": 572101
   },
   {
    "file": "frames/shot-17-start.jpg",
@@ -787,12 +787,12 @@
    "state": "start",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
    "timing": "4:43.8 closing view, Svalbard large, mainland visible",
-   "note": "",
+   "note": "v4 full-frame land, whole zone+mainland, plates over open sea",
    "size": [
     1920,
     1080
    ],
-   "bytes": 179900
+   "bytes": 223972
   },
   {
    "file": "frames/shot-24-mid.jpg",
@@ -800,12 +800,12 @@
    "state": "mid",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
    "timing": "4:52.0 thesis plates over sea, Bear Island on dot",
-   "note": "",
+   "note": "v4 full-frame land, whole zone+mainland, plates over open sea",
    "size": [
     1920,
     1080
    ],
-   "bytes": 250717
+   "bytes": 281180
   },
   {
    "file": "frames/shot-24-end.jpg",
@@ -813,12 +813,12 @@
    "state": "end",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
    "timing": "4:57.6 end CTA pill fully visible, held + tail",
-   "note": "",
+   "note": "v4 full-frame land, whole zone+mainland, plates over open sea",
    "size": [
     1920,
     1080
    ],
-   "bytes": 261992
+   "bytes": 297271
   }
  ]
 }
