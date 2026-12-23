@@ -1,5 +1,5 @@
 {
- "package": "Svalbard build-for-review frames v2 \u2014 NOT picture lock",
+ "package": "Svalbard build-for-review frames v3 \u2014 NOT picture lock",
  "frames": [
   {
    "file": "frames/shot-01-start.jpg",
@@ -77,7 +77,7 @@
     1920,
     1080
    ],
-   "bytes": 188503
+   "bytes": 197731
   },
   {
    "file": "frames/shot-03-mid.jpg",
@@ -90,7 +90,7 @@
     1920,
     1080
    ],
-   "bytes": 228359
+   "bytes": 237072
   },
   {
    "file": "frames/shot-03-prepill.jpg",
@@ -103,7 +103,7 @@
     1920,
     1080
    ],
-   "bytes": 245715
+   "bytes": 250092
   },
   {
    "file": "frames/shot-03-pill-write.jpg",
@@ -116,7 +116,7 @@
     1920,
     1080
    ],
-   "bytes": 255026
+   "bytes": 259180
   },
   {
    "file": "frames/shot-03-end.jpg",
@@ -129,7 +129,7 @@
     1920,
     1080
    ],
-   "bytes": 261371
+   "bytes": 264228
   },
   {
    "file": "frames/shot-04-start.jpg",
@@ -207,20 +207,20 @@
     1920,
     1080
    ],
-   "bytes": 587227
+   "bytes": 585970
   },
   {
    "file": "frames/shot-06-mid.jpg",
    "shot": 6,
    "state": "mid",
    "sentence": "In 1596, Willem Barentsz's expedition made the first undisputed recorded sighting of these coasts. A chart published in 1598, after his death, showed Spitsbergen as 'the New Land'.",
-   "timing": "0:45.1 second sentence, plate writing",
+   "timing": "0:45.1 second sentence, plates clear of chart",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 613161
+   "bytes": 637129
   },
   {
    "file": "frames/shot-06-end.jpg",
@@ -233,7 +233,7 @@
     1920,
     1080
    ],
-   "bytes": 701073
+   "bytes": 658515
   },
   {
    "file": "frames/shot-07-start.jpg",
@@ -272,7 +272,7 @@
     1920,
     1080
    ],
-   "bytes": 284262
+   "bytes": 296014
   },
   {
    "file": "frames/shot-08-mid.jpg",
@@ -285,7 +285,7 @@
     1920,
     1080
    ],
-   "bytes": 380616
+   "bytes": 393546
   },
   {
    "file": "frames/shot-08-end.jpg",
@@ -298,7 +298,7 @@
     1920,
     1080
    ],
-   "bytes": 506523
+   "bytes": 486077
   },
   {
    "file": "frames/shot-09-start.jpg",
@@ -311,7 +311,7 @@
     1920,
     1080
    ],
-   "bytes": 242733
+   "bytes": 234715
   },
   {
    "file": "frames/shot-09-end.jpg",
@@ -324,7 +324,7 @@
     1920,
     1080
    ],
-   "bytes": 348435
+   "bytes": 340269
   },
   {
    "file": "frames/shot-10-start.jpg",
@@ -337,7 +337,7 @@
     1920,
     1080
    ],
-   "bytes": 194784
+   "bytes": 193450
   },
   {
    "file": "frames/shot-10-mid.jpg",
@@ -350,7 +350,7 @@
     1920,
     1080
    ],
-   "bytes": 260367
+   "bytes": 259522
   },
   {
    "file": "frames/shot-10-end.jpg",
@@ -363,7 +363,7 @@
     1920,
     1080
    ],
-   "bytes": 312635
+   "bytes": 303004
   },
   {
    "file": "frames/shot-11-start.jpg",
@@ -389,7 +389,7 @@
     1920,
     1080
    ],
-   "bytes": 294340
+   "bytes": 288123
   },
   {
    "file": "frames/shot-12-start.jpg",
@@ -402,7 +402,7 @@
     1920,
     1080
    ],
-   "bytes": 202376
+   "bytes": 201416
   },
   {
    "file": "frames/shot-12-end.jpg",
@@ -415,7 +415,7 @@
     1920,
     1080
    ],
-   "bytes": 289332
+   "bytes": 289683
   },
   {
    "file": "frames/shot-13-start.jpg",
@@ -474,13 +474,13 @@
    "shot": 15,
    "state": "start",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
-   "timing": "2:23.7 start, snow recovered, one plate",
+   "timing": "2:23.7 start, ice texture kept, Billefjorden on fjord",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 616397
+   "bytes": 804088
   },
   {
    "file": "frames/shot-15-mid.jpg",
@@ -493,7 +493,7 @@
     1920,
     1080
    ],
-   "bytes": 624836
+   "bytes": 812210
   },
   {
    "file": "frames/shot-15-end.jpg",
@@ -506,7 +506,7 @@
     1920,
     1080
    ],
-   "bytes": 617715
+   "bytes": 803802
   },
   {
    "file": "frames/shot-16-start.jpg",
@@ -519,7 +519,7 @@
     1920,
     1080
    ],
-   "bytes": 558901
+   "bytes": 532975
   },
   {
    "file": "frames/shot-16-end.jpg",
@@ -532,7 +532,7 @@
     1920,
     1080
    ],
-   "bytes": 562554
+   "bytes": 539300
   },
   {
    "file": "frames/shot-17-start.jpg",
@@ -617,26 +617,26 @@
    "shot": 19,
    "state": "mid",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:31.6 lane drawing to Longyearbyen end",
+   "timing": "3:31.6 lane drawing south from Longyearbyen",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 188322
+   "bytes": 188994
   },
   {
    "file": "frames/shot-19-end.jpg",
    "shot": 19,
    "state": "end",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:39.5 end, Longyearbyen cable end visible + ringed",
+   "timing": "3:39.5 end, arrow head at Harstad, both ends ringed",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 210301
+   "bytes": 211223
   },
   {
    "file": "frames/shot-20-start.jpg",
@@ -649,7 +649,7 @@
     1920,
     1080
    ],
-   "bytes": 272378
+   "bytes": 272643
   },
   {
    "file": "frames/shot-20-mid.jpg",
@@ -662,7 +662,7 @@
     1920,
     1080
    ],
-   "bytes": 304366
+   "bytes": 304708
   },
   {
    "file": "frames/shot-20-end.jpg",
@@ -675,7 +675,7 @@
     1920,
     1080
    ],
-   "bytes": 305365
+   "bytes": 305576
   },
   {
    "file": "frames/shot-21-start.jpg",
@@ -688,7 +688,7 @@
     1920,
     1080
    ],
-   "bytes": 240860
+   "bytes": 240667
   },
   {
    "file": "frames/shot-21-mid.jpg",
@@ -701,7 +701,7 @@
     1920,
     1080
    ],
-   "bytes": 276682
+   "bytes": 276512
   },
   {
    "file": "frames/shot-21-end.jpg",
@@ -714,7 +714,7 @@
     1920,
     1080
    ],
-   "bytes": 276534
+   "bytes": 276311
   },
   {
    "file": "frames/shot-22-start.jpg",
@@ -727,7 +727,7 @@
     1920,
     1080
    ],
-   "bytes": 221112
+   "bytes": 226708
   },
   {
    "file": "frames/shot-22-mid.jpg",
@@ -740,7 +740,7 @@
     1920,
     1080
    ],
-   "bytes": 260269
+   "bytes": 265902
   },
   {
    "file": "frames/shot-22-end.jpg",
@@ -753,7 +753,7 @@
     1920,
     1080
    ],
-   "bytes": 255174
+   "bytes": 261239
   },
   {
    "file": "frames/shot-23-start.jpg",
@@ -766,7 +766,7 @@
     1920,
     1080
    ],
-   "bytes": 561481
+   "bytes": 553513
   },
   {
    "file": "frames/shot-23-end.jpg",
@@ -779,33 +779,33 @@
     1920,
     1080
    ],
-   "bytes": 596288
+   "bytes": 588238
   },
   {
    "file": "frames/shot-24-start.jpg",
    "shot": 24,
    "state": "start",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
-   "timing": "4:43.8 closing view, Svalbard large + clear",
+   "timing": "4:43.8 closing view, Svalbard large, mainland visible",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 127352
+   "bytes": 179900
   },
   {
    "file": "frames/shot-24-mid.jpg",
    "shot": 24,
    "state": "mid",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
-   "timing": "4:52.0 thesis plates over sea, Svalbard clear",
+   "timing": "4:52.0 thesis plates over sea, Bear Island on dot",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 210759
+   "bytes": 250717
   },
   {
    "file": "frames/shot-24-end.jpg",
@@ -818,7 +818,7 @@
     1920,
     1080
    ],
-   "bytes": 225617
+   "bytes": 261992
   }
  ]
 }

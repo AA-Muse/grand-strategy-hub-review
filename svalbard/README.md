@@ -1,79 +1,62 @@
-# Svalbard — build-for-review frames v2 (NOT picture lock)
+# Svalbard review frames v3 — FIX round (23 Dec 2026)
 
-Claude v27 verdict (23 Dec 2026, Svalbard section): "Svalbard frames v1:
-FIX … Next: … Svalbard v2 with a hook clip. You may keep building, but
-there's no picture lock." This package applies that FIX list whole.
-**Nothing published, no PASS claimed, not sent to Claude/ChatGPT in this
-pass (parent runs the gates).**
+Built applying Claude's v28 verdict (Svalbard v2 FIX, 12 items) whole.
+**No PASS claimed, nothing published, not sent to Claude/ChatGPT, not
+uploaded anywhere.** For Claude re-judgement.
 
 ## Contents
-- `frames/` — 63 frames, 1920×1080, start/mid/end states (text written
-  on, Arrows D single-outline lanes drawn on, pill write + hold).
-  24 shots; shot 3 includes `prepill` (pain ends 9.819 s), `pill-write`
-  (0:10) and `end` = pill fully visible, held through 0:13.
-- `hook-clip-v2.mp4` — 13.0 s, 1920×1080, 30 fps, every frame rendered
-  individually (slow zoom + crossfades between v2 states). Magnus
-  hook+CTA audio: pain ends 9.819 s measured, pill writes on at 0:10,
-  held through 0:13. Measured −14.07 LUFS / −2.17 dBTP. No music yet
-  (YouTube Audio Library track not chosen); human listen still owed.
-- `contact-sheets/` — end-states, all-states, hook-clip frames,
-  zooms (shot 5 measuring line, shot 17 lane/Bear Island, shot 19 ends).
-- `script-v4.md` — no spoken line changed; v27 picture FIX noted exact.
-- `image-licence-list-v6.md` — sources, rights, credits, BY-SA flag.
-- `map-count-v2.md` — honest recount: **21 distinct views** (14 map views
-  with the 3/20/21/22 Kartverket family counted once + 7 photo/document
-  views not counted as maps; collapsing the two Barentsburg photos
-  still leaves 20).
-- `timings-hook-proof.md`, `frames-manifest.json`,
-  `MANIFEST-VERIFICATION.md` — diff-verified, zero empty files.
+- `frames/` — 63 frames, all 1920×1080, start/mid/end states, 24 shots.
+- `contact-sheets/` — end states, all states, hook-clip sample frames.
+- `hook-clip-v3.mp4` — 13.0 s, 1920×1080, 30 fps native (390 individually
+  rendered frames, 0 consecutive duplicates), −14.2 LUFS, true peak
+  −2.1 dBFS. Pain ends 9.819 s (measured), subscribe pill writes at 0:10,
+  held through 0:13. Plates/credits fixed; zoom on picture only.
+- `script-v4.md` — unchanged from v2 (no spoken line changed in v3).
+- `map-count-v3.md`, `image-licence-list-v7.md`,
+  `PREVIOUS-LEARNINGS-PROOF.md`, `timings-hook-proof.md`,
+  `frames-manifest.json`, `MANIFEST-VERIFICATION.md`.
 
-## Claude v27 FIX — per item
-- **3/21/22:** plates moved off Svalbard (bottom bar / sea space),
-  frames widened so the whole zone lines are inside the frame.
-- **3 pill:** end frame carries the subscribe pill, held through 0:13.
-- **4:** reframed on mainland Norway → Svalbard → North Pole strip of the
-  CIA map; "MAINLAND NORWAY" labelled with leader; 74°N/81°N ticks.
-- **5:** arrow replaced by a measuring line (end ticks), "about 840 km"
-  plate beside its midpoint; "about 1,300 km to the North Pole" kept.
-- **9/10/12:** zoomed to the quoted article's English column
-  (9 = Article 1; 10 = Article 2 mid-state → Article 3 end-state;
-  12 = Article 9). **12 highlight is Article 9 only** — the v1 box ran
-  from Article 8 into Article 10.
-- **11:** plates in top/bottom bars, off the map incl. the Arctic.
-  UAE 2026 accession **confirmed in the source map**: SVG style line 126
-  puts `.ae` in the green party fill `#008000`; path `class="land ae"`
-  is titled "United Arab Emirates". Ringed on frame + bottom-bar plate.
-- **15:** blown snow highlight-recovered (whites rolled off, texture
-  back); one plate at a time at the bottom, subject clear.
-- **16:** land lifted readable; "BARENTS SEA" top-centre over the sea,
-  clear of the plate (plate moved to the bottom).
-- **17:** route extended past Iceland into the open Atlantic as one
-  smooth Arrows D lane (Catmull-Rom spline, single outline), Bear Island
-  marker + ring, doubled credit removed (single credit line).
-- **19:** Longyearbyen/Hotellneset cable end visible, ringed, labelled
-  with leader; Harstad end likewise; plates at the bottom.
-- **20:** IBCAO research figure removed; Kartverket territorial sea
-  (12 nm, blue) + Fisheries Protection Zone (200 nm, gold dashed)
-  geometry, Norway/Russia positions plated in sequence, outward lane.
-- **23:** area label tied to its dot by a leader line, dot ringed.
-- **24:** reframed so Svalbard is large and clear top-centre, thesis
-  plates over the Barents Sea below, end CTA pill held.
-- **Kept passed:** #1 reframe, distances, no "1919", #6/#14 incl. 2022.
-- **Cuba lessons kept:** first-10 s pain → CTA → end CTA, all text
-  written/animated, Arrows D single-outline lanes, readable text,
-  no label collisions / hidden subjects (checked full-size),
-  no empty files, credits author + licence.
+## Claude's 12 fixes — what changed, per item
+1. **3/21/22 false-land wedge** — land layer rebuilt: rings densified,
+   projected, clipped in pixel space (the wedge was lon/lat-space clip
+   edges projected as long diagonals). Barents Sea is open water on all
+   three; Norway/Russia labels sit on their land. Shot 3 reframed
+   (centre 18.0°E 77.55°N, 3,350 km) so the zone's southern tip clears
+   the bottom plate.
+2. **Hook clip zoom** — picture and overlays separated; zoom (1.00→1.04)
+   applies to the picture only, plates/labels/credits fixed. BY-SA credit
+   on shot 2 fully in frame at zoom end (verified frame 147).
+3. **16 blue blotches** — inland blue components (Kola lakes) desaturated
+   to slate; border-connected sea kept. Checked 15 the same way.
+4. **15 ice/seam/label** — highlight shoulder instead of flat-grey
+   recovery, reframed crop, seam strip interpolated, "Billefjorden" moved
+   onto the fjord water south of Pyramiden. Residual: ice-cap centre is
+   still bright/flat (it is blown in the source) and a faint seam trace
+   remains top-left — stated honestly, not hidden.
+5. **19 arrow** — redrawn Longyearbyen → Harstad; arrowhead at Harstad,
+   travelling south, matching "data goes south".
+6. **23 Recherchefjorden** — label removed (Claude's allowed option);
+   Bellsund and Søre Fagerfjord labels remain, on their water/area.
+7. **11 plate** — now reads exactly "UAE joined 2026".
+8. **24 closing** — new Sentinel-2 mosaic (centre 20.5°E 75.45°N,
+   2,050 km, 154 tiles, 2022–2025) composited over Natural Earth /
+   Kartverket land underlay where coverage is absent: Svalbard large and
+   clear top-centre, mainland Norway coast visible and labelled at the
+   bottom, Bear Island dot with label beside it, FPZ outer boundary only.
+9. **Map count** — see `map-count-v3.md`: 21 distinct views with 24 now a
+   genuinely different view; 20 if Claude collapses it. Either way ≥20.
+10. **6/8 mid plates** — chart/map panels shifted right; plates sit in
+    the left margin, clear of chart/map edges in start/mid/end.
+11. **9/10/12 fragments** — crop-edge letter fragments masked with paper
+    colour; article headings fully in frame; quoted text untouched.
+12. **Proof doc** — `PREVIOUS-LEARNINGS-PROOF.md` rewritten against the
+    actual v3 frames; stale v1 "PLANNED/GATE" framing removed.
 
-## Honest gaps / gates still owed
-1. **Owner's yes on rendered base maps** (3/20/21/22 Kartverket renders;
-   Sentinel/NASA labelled views) — owed, not waived.
-2. **BY-SA share-alike decision** (shots 2/11/14) — owed, not waived.
-3. **Human listen** — hook timing is silence-measured, not ear/ASR.
-4. Claude PASS on v2 frames + hook clip, then ChatGPT
-   thumbnail/retention/hooks. No publish before all gates.
-5. Sentinel wide views at tile-preview resolution; Kartverket
-   licence-version discrepancy (CC BY 4.0 terms page vs CC BY 3.0 NO
-   metadata link) flagged in licence list v6.
-6. Shot 20/22: neighbouring shelf/zone geometry continues beyond the
-   frame edges (ordinary map framing); the Svalbard zone lines
-   themselves are whole in 3/21/22 as Claude asked.
+## Still owed / honest gaps
+- Human listen of hook VO (timing is silence-measured, not ear/ASR).
+- Owner's yes on rendered base maps (3/20/21/22 family, 24 underlay).
+- BY-SA share-alike decision (shots 2, 11, 14).
+- Claude PASS, then ChatGPT thumbnail/retention/hooks gate.
+- Shot 15 residual seam trace + bright ice centre (above).
+- Shot 24: Novaya Zemlya/Greenland appear as vector land at frame edges
+  where Sentinel coverage is absent; disclosed in credit.
