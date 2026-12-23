@@ -1,5 +1,5 @@
 {
- "package": "Svalbard build-for-review frames v1 \u2014 NOT picture lock",
+ "package": "Svalbard build-for-review frames v2 \u2014 NOT picture lock",
  "frames": [
   {
    "file": "frames/shot-01-start.jpg",
@@ -77,33 +77,33 @@
     1920,
     1080
    ],
-   "bytes": 165523
+   "bytes": 188503
   },
   {
    "file": "frames/shot-03-mid.jpg",
    "shot": 3,
    "state": "mid",
    "sentence": "Norway may not build a naval base, and the seas are disputed.",
-   "timing": "0:07.5 hook S3 plate writing",
+   "timing": "0:07.5 hook S3 plate writing, Svalbard clear",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 218225
+   "bytes": 228359
   },
   {
-   "file": "frames/shot-03-end.jpg",
+   "file": "frames/shot-03-prepill.jpg",
    "shot": 3,
-   "state": "end",
+   "state": "prepill",
    "sentence": "Norway may not build a naval base, and the seas are disputed.",
-   "timing": "0:09.8 pain ends (measured 9.819s)",
+   "timing": "0:09.8 pain ends (measured 9.819s), pill not yet on",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 220726
+   "bytes": 245715
   },
   {
    "file": "frames/shot-03-pill-write.jpg",
@@ -116,85 +116,85 @@
     1920,
     1080
    ],
-   "bytes": 228220
+   "bytes": 255026
   },
   {
-   "file": "frames/shot-03-pill-hold.jpg",
+   "file": "frames/shot-03-end.jpg",
    "shot": 3,
-   "state": "pill-hold",
+   "state": "end",
    "sentence": "Subscribe \u2014 and see why.",
-   "timing": "0:10.5-0:13 pill fully visible, held",
+   "timing": "0:10.5-0:13 END frame: pill fully visible, held through 0:13",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 235381
+   "bytes": 261371
   },
   {
    "file": "frames/shot-04-start.jpg",
    "shot": 4,
    "state": "start",
    "sentence": "Svalbard sits between mainland Norway and the North Pole, between 74 and 81 degrees north. Bear Island, its southernmost island, belongs to the same archipelago.",
-   "timing": "0:13.0 start",
+   "timing": "0:13.0 start, Norway-to-Pole framing",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 354906
+   "bytes": 260771
   },
   {
    "file": "frames/shot-04-end.jpg",
    "shot": 4,
    "state": "end",
    "sentence": "Svalbard sits between mainland Norway and the North Pole, between 74 and 81 degrees north. Bear Island, its southernmost island, belongs to the same archipelago.",
-   "timing": "0:25.4 end",
+   "timing": "0:25.4 end, mainland Norway labelled",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 446732
+   "bytes": 384199
   },
   {
    "file": "frames/shot-05-start.jpg",
    "shot": 5,
    "state": "start",
    "sentence": "Its main town, Longyearbyen, at about 78 degrees north, lies about 1,300 kilometres from the Pole. Mainland Norway is closer, about 840 kilometres away.",
-   "timing": "0:25.4 lane not yet drawn",
+   "timing": "0:25.4 measuring line not yet drawn",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 259381
+   "bytes": 259015
   },
   {
    "file": "frames/shot-05-mid.jpg",
    "shot": 5,
    "state": "mid",
    "sentence": "Its main town, Longyearbyen, at about 78 degrees north, lies about 1,300 kilometres from the Pole. Mainland Norway is closer, about 840 kilometres away.",
-   "timing": "0:31.8 lane drawing, plates writing",
+   "timing": "0:31.8 measuring line drawing, label beside it",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 286819
+   "bytes": 284715
   },
   {
    "file": "frames/shot-05-end.jpg",
    "shot": 5,
    "state": "end",
    "sentence": "Its main town, Longyearbyen, at about 78 degrees north, lies about 1,300 kilometres from the Pole. Mainland Norway is closer, about 840 kilometres away.",
-   "timing": "0:38.2 end",
+   "timing": "0:38.2 end, 'about 840 km' beside measuring line",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 307922
+   "bytes": 305543
   },
   {
    "file": "frames/shot-06-start.jpg",
@@ -305,104 +305,117 @@
    "shot": 9,
    "state": "start",
    "sentence": "A treaty signed in Paris in 1920 recognised Norway's full and absolute sovereignty, on conditions. It came into force in 1925, and Svalbard became part of the Kingdom of Norway.",
-   "timing": "1:17.7 Article 1 page",
+   "timing": "1:17.7 Article 1 zoom establishes",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 209406
+   "bytes": 242733
   },
   {
    "file": "frames/shot-09-end.jpg",
    "shot": 9,
    "state": "end",
    "sentence": "A treaty signed in Paris in 1920 recognised Norway's full and absolute sovereignty, on conditions. It came into force in 1925, and Svalbard became part of the Kingdom of Norway.",
-   "timing": "1:32.4 end",
+   "timing": "1:32.4 end, zoomed to Article 1",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 291242
+   "bytes": 348435
   },
   {
    "file": "frames/shot-10-start.jpg",
    "shot": 10,
    "state": "start",
    "sentence": "But nationals of every treaty party got equal rights to enter, fish, hunt, mine and trade. No monopoly is allowed, and all must obey local Norwegian law.",
-   "timing": "1:32.4 Articles 2-3 page",
+   "timing": "1:32.4 Article 2 zoom establishes",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 230228
+   "bytes": 194784
+  },
+  {
+   "file": "frames/shot-10-mid.jpg",
+   "shot": 10,
+   "state": "mid",
+   "sentence": "But nationals of every treaty party got equal rights to enter, fish, hunt, mine and trade. No monopoly is allowed, and all must obey local Norwegian law.",
+   "timing": "1:39.0 Article 2 quoted text zoomed",
+   "note": "",
+   "size": [
+    1920,
+    1080
+   ],
+   "bytes": 260367
   },
   {
    "file": "frames/shot-10-end.jpg",
    "shot": 10,
    "state": "end",
    "sentence": "But nationals of every treaty party got equal rights to enter, fish, hunt, mine and trade. No monopoly is allowed, and all must obey local Norwegian law.",
-   "timing": "1:45.7 end",
+   "timing": "1:45.7 end, zoomed to Article 3",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 319238
+   "bytes": 312635
   },
   {
    "file": "frames/shot-11-start.jpg",
    "shot": 11,
    "state": "start",
    "sentence": "Nearly fifty countries are now parties, from the United States and Britain to Russia, China and India.",
-   "timing": "1:45.7 signatories map (margin slot)",
+   "timing": "1:45.7 signatories map, plates off map",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 223600
+   "bytes": 194617
   },
   {
    "file": "frames/shot-11-end.jpg",
    "shot": 11,
    "state": "end",
    "sentence": "Nearly fifty countries are now parties, from the United States and Britain to Russia, China and India.",
-   "timing": "1:54.4 end",
+   "timing": "1:54.4 end, UAE 2026 accession verified + marked",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 290087
+   "bytes": 294340
   },
   {
    "file": "frames/shot-12-start.jpg",
    "shot": 12,
    "state": "start",
    "sentence": "And Article 9 bars any naval base or fortification: the islands may never be used for warlike purposes. That article still matters to anyone planning military activity here.",
-   "timing": "1:54.4 Article 9 page",
+   "timing": "1:54.4 Article 9 zoom establishes",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 222764
+   "bytes": 202376
   },
   {
    "file": "frames/shot-12-end.jpg",
    "shot": 12,
    "state": "end",
    "sentence": "And Article 9 bars any naval base or fortification: the islands may never be used for warlike purposes. That article still matters to anyone planning military activity here.",
-   "timing": "2:08.2 end",
+   "timing": "2:08.2 end, Article 9 only highlighted",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 297916
+   "bytes": 289332
   },
   {
    "file": "frames/shot-13-start.jpg",
@@ -461,65 +474,65 @@
    "shot": 15,
    "state": "start",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
-   "timing": "2:23.7 start",
+   "timing": "2:23.7 start, snow recovered, one plate",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 659697
+   "bytes": 616397
   },
   {
    "file": "frames/shot-15-mid.jpg",
    "shot": 15,
    "state": "mid",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
-   "timing": "2:34.0 closure reasons plate",
+   "timing": "2:34.0 closure-reasons plate replaces first",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 645173
+   "bytes": 624836
   },
   {
    "file": "frames/shot-15-end.jpg",
    "shot": 15,
    "state": "end",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
-   "timing": "2:44.8 end",
+   "timing": "2:44.8 end, single plate, subject clear",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 644076
+   "bytes": 617715
   },
   {
    "file": "frames/shot-16-start.jpg",
    "shot": 16,
    "state": "start",
    "sentence": "Across the Barents Sea, Russia's Northern Fleet is headquartered at Severomorsk, on the Kola Peninsula. The peninsula also hosts many of Russia's strategic nuclear submarines.",
-   "timing": "2:44.8 start",
+   "timing": "2:44.8 start, land lifted readable",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 456817
+   "bytes": 558901
   },
   {
    "file": "frames/shot-16-end.jpg",
    "shot": 16,
    "state": "end",
    "sentence": "Across the Barents Sea, Russia's Northern Fleet is headquartered at Severomorsk, on the Kola Peninsula. The peninsula also hosts many of Russia's strategic nuclear submarines.",
-   "timing": "2:57.2 end",
+   "timing": "2:57.2 end, BARENTS SEA clear of plate",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 479338
+   "bytes": 562554
   },
   {
    "file": "frames/shot-17-start.jpg",
@@ -532,33 +545,33 @@
     1920,
     1080
    ],
-   "bytes": 314658
+   "bytes": 324633
   },
   {
    "file": "frames/shot-17-mid.jpg",
    "shot": 17,
    "state": "mid",
    "sentence": "The fleet's route to the Atlantic runs through the Bear Gap, between Svalbard and northern Norway. Farther southwest lies a second barrier, the Greenland-Iceland-UK gap.",
-   "timing": "3:03.4 lane drawing through Bear Gap",
+   "timing": "3:03.4 smooth lane drawing through Bear Gap",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 337283
+   "bytes": 351064
   },
   {
    "file": "frames/shot-17-end.jpg",
    "shot": 17,
    "state": "end",
    "sentence": "The fleet's route to the Atlantic runs through the Bear Gap, between Svalbard and northern Norway. Farther southwest lies a second barrier, the Greenland-Iceland-UK gap.",
-   "timing": "3:09.6 end",
+   "timing": "3:09.6 end, route past Iceland into open Atlantic, Bear Island marked",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 363244
+   "bytes": 382784
   },
   {
    "file": "frames/shot-18-start.jpg",
@@ -591,195 +604,208 @@
    "shot": 19,
    "state": "start",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:23.8 lane not yet drawn",
+   "timing": "3:23.8 lane not yet drawn, both ends in frame",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 142534
+   "bytes": 148547
   },
   {
    "file": "frames/shot-19-mid.jpg",
    "shot": 19,
    "state": "mid",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:31.6 lane drawing",
+   "timing": "3:31.6 lane drawing to Longyearbyen end",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 178563
+   "bytes": 188322
   },
   {
    "file": "frames/shot-19-end.jpg",
    "shot": 19,
    "state": "end",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:39.5 end",
+   "timing": "3:39.5 end, Longyearbyen cable end visible + ringed",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 227550
+   "bytes": 210301
   },
   {
    "file": "frames/shot-20-start.jpg",
    "shot": 20,
    "state": "start",
    "sentence": "At sea, the argument changes. Norway says equal treaty rights stop at the territorial sea. Russia and several others say they reach farther.",
-   "timing": "3:39.5 start",
+   "timing": "3:39.5 Kartverket territorial-sea geometry",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 433005
+   "bytes": 272378
+  },
+  {
+   "file": "frames/shot-20-mid.jpg",
+   "shot": 20,
+   "state": "mid",
+   "sentence": "At sea, the argument changes. Norway says equal treaty rights stop at the territorial sea. Russia and several others say they reach farther.",
+   "timing": "3:45.2 Norway position at territorial sea",
+   "note": "",
+   "size": [
+    1920,
+    1080
+   ],
+   "bytes": 304366
   },
   {
    "file": "frames/shot-20-end.jpg",
    "shot": 20,
    "state": "end",
    "sentence": "At sea, the argument changes. Norway says equal treaty rights stop at the territorial sea. Russia and several others say they reach farther.",
-   "timing": "3:50.9 end",
+   "timing": "3:50.9 end, Russia+others reach farther",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 530656
+   "bytes": 305365
   },
   {
    "file": "frames/shot-21-start.jpg",
    "shot": 21,
    "state": "start",
    "sentence": "Since 1977, Norway has run a 200-nautical-mile Fisheries Protection Zone here, not a full exclusive economic zone. Russia disputes its legal basis, yet the two countries still set Barents Sea cod quotas together.",
-   "timing": "3:50.9 zones establish (margin slot)",
+   "timing": "3:50.9 zones establish, whole zone lines in frame",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 225950
+   "bytes": 240860
   },
   {
    "file": "frames/shot-21-mid.jpg",
    "shot": 21,
    "state": "mid",
    "sentence": "Since 1977, Norway has run a 200-nautical-mile Fisheries Protection Zone here, not a full exclusive economic zone. Russia disputes its legal basis, yet the two countries still set Barents Sea cod quotas together.",
-   "timing": "3:58.9 FPZ plate",
+   "timing": "3:58.9 FPZ plate in sea space, Svalbard clear",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 255644
+   "bytes": 276682
   },
   {
    "file": "frames/shot-21-end.jpg",
    "shot": 21,
    "state": "end",
    "sentence": "Since 1977, Norway has run a 200-nautical-mile Fisheries Protection Zone here, not a full exclusive economic zone. Russia disputes its legal basis, yet the two countries still set Barents Sea cod quotas together.",
-   "timing": "4:07.0 end",
+   "timing": "4:07.0 end, plate off Svalbard",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 288495
+   "bytes": 276534
   },
   {
    "file": "frames/shot-22-start.jpg",
    "shot": 22,
    "state": "start",
    "sentence": "Even snow crab became a court fight. In 2023, Norway's Supreme Court ruled that treaty rights do not reach the continental shelf beyond Svalbard's territorial waters. Snow crab lives on the seabed, so it counts as a shelf resource. Not everyone accepts that ruling's reach.",
-   "timing": "4:07.0 nested zones establish (margin slot)",
+   "timing": "4:07.0 nested zones, whole lines in frame",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 198099
+   "bytes": 221112
   },
   {
    "file": "frames/shot-22-mid.jpg",
    "shot": 22,
    "state": "mid",
    "sentence": "Even snow crab became a court fight. In 2023, Norway's Supreme Court ruled that treaty rights do not reach the continental shelf beyond Svalbard's territorial waters. Snow crab lives on the seabed, so it counts as a shelf resource. Not everyone accepts that ruling's reach.",
-   "timing": "4:17.8 ruling plate",
+   "timing": "4:17.8 ruling plate in sea space",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 247816
+   "bytes": 260269
   },
   {
    "file": "frames/shot-22-end.jpg",
    "shot": 22,
    "state": "end",
    "sentence": "Even snow crab became a court fight. In 2023, Norway's Supreme Court ruled that treaty rights do not reach the continental shelf beyond Svalbard's territorial waters. Snow crab lives on the seabed, so it counts as a shelf resource. Not everyone accepts that ruling's reach.",
-   "timing": "4:28.7 end",
+   "timing": "4:28.7 end, plate off Svalbard",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 279235
+   "bytes": 255174
   },
   {
    "file": "frames/shot-23-start.jpg",
    "shot": 23,
    "state": "start",
    "sentence": "And in 2024 Norway used security law to require its consent before Svalbard's last private land could be sold. The sixty square kilometres had been marketed for three hundred million euros.",
-   "timing": "4:28.7 start",
+   "timing": "4:28.7 start, label tied to dot",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 579013
+   "bytes": 561481
   },
   {
    "file": "frames/shot-23-end.jpg",
    "shot": 23,
    "state": "end",
    "sentence": "And in 2024 Norway used security law to require its consent before Svalbard's last private land could be sold. The sixty square kilometres had been marketed for three hundred million euros.",
-   "timing": "4:43.8 end",
+   "timing": "4:43.8 end, leader line dot-to-label",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 610834
+   "bytes": 596288
   },
   {
    "file": "frames/shot-24-start.jpg",
    "shot": 24,
    "state": "start",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
-   "timing": "4:43.8 closing view establishes",
+   "timing": "4:43.8 closing view, Svalbard large + clear",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 164631
+   "bytes": 127352
   },
   {
    "file": "frames/shot-24-mid.jpg",
    "shot": 24,
    "state": "mid",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
-   "timing": "4:52.0 thesis plates",
+   "timing": "4:52.0 thesis plates over sea, Svalbard clear",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 234067
+   "bytes": 210759
   },
   {
    "file": "frames/shot-24-end.jpg",
@@ -792,7 +818,7 @@
     1920,
     1080
    ],
-   "bytes": 246902
+   "bytes": 225617
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Svalbard — timings & hook proof (build-for-review frames v1)
+# Svalbard — timings & hook proof (build-for-review frames v2)
 
 ## Hook (measured, Claude v26 accepted 9.819s)
 Source: `../hook-measured-plan.md`, audio in `../vo-hook/`
@@ -12,7 +12,7 @@ Source: `../hook-measured-plan.md`, audio in `../vo-hook/`
   10.217s, span 2.339s (slot 0:10–0:13).
 - Pill: writes on at **0:10.0** over moving shot-3 view
   (`frames/shot-03-pill-write.jpg`), fully visible and **held** through
-  the CTA slot (`frames/shot-03-pill-hold.jpg`). Cuba lesson applied:
+  the CTA slot (`frames/shot-03-end.jpg (pill held through 0:13)`). Cuba lesson applied:
   pill does not dissolve early.
 - Visual for every hook sentence: S1 plate on archipelago view, S2 plate
   on Barentsburg town, S3 plate + disputed FPZ outline.
@@ -28,7 +28,7 @@ Source: `../hook-measured-plan.md`, audio in `../vo-hook/`
 |---|---|---|
 | 1 | 0:00.0–0:02.2 | start/mid/end |
 | 2 | 0:02.5–0:04.8 | start/end |
-| 3 | 0:05.2–0:09.8 pain; pill 0:10.0–0:13 | start/mid/end/pill-write/pill-hold |
+| 3 | 0:05.2–0:09.8 pain; pill 0:10.0–0:13 | start/mid/prepill/pill-write/end (pill held) |
 | 4 | 0:13.0–0:25.4 | start/end |
 | 5 | 0:25.4–0:38.2 | start/mid/end (lane draws) |
 | 6 | 0:38.2–0:52.0 | start/mid/end (detail) |
@@ -56,3 +56,11 @@ Arrows D lanes drawn on (frac states); transitions 1.2–1.6s smooth at
 master build; sentence-by-sentence visual match per frames-manifest.json.
 Full video render not in this package (frames deliverable; Cuba v27 has
 render priority). No picture lock claimed.
+
+## v2 hook clip (23 Dec 2026)
+`hook-clip-v2.mp4`: 13.0 s, 1920x1080, 30 fps, every frame rendered
+individually. Shot 1 (0-2.41 s) -> shot 2 (2.41-5.11 s) -> shot 3
+(5.11-13 s); pain ends 9.819 s measured, pill writes on at 0:10,
+fully visible and held through 0:13 (shot-03-end frame). Audio =
+hook-plus-cta-proof-speed81 take, measured -14.07 LUFS / -2.17 dBTP.
+No music yet; human listen still owed.

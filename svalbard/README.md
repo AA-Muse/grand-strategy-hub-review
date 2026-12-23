@@ -11,10 +11,10 @@ pass (parent runs the gates).**
   on, Arrows D single-outline lanes drawn on, pill write + hold).
   24 shots; shot 3 includes `prepill` (pain ends 9.819 s), `pill-write`
   (0:10) and `end` = pill fully visible, held through 0:13.
-- `hook-clip-v2.mp4` — 13.0 s, 1920×1080, 24 fps, every frame rendered
+- `hook-clip-v2.mp4` — 13.0 s, 1920×1080, 30 fps, every frame rendered
   individually (slow zoom + crossfades between v2 states). Magnus
   hook+CTA audio: pain ends 9.819 s measured, pill writes on at 0:10,
-  held through 0:13. Measured −15.1 LUFS / −2.28 dBTP. No music yet
+  held through 0:13. Measured −14.07 LUFS / −2.17 dBTP. No music yet
   (YouTube Audio Library track not chosen); human listen still owed.
 - `contact-sheets/` — end-states, all-states, hook-clip frames,
   zooms (shot 5 measuring line, shot 17 lane/Bear Island, shot 19 ends).
