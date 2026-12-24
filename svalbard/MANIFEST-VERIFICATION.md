@@ -1,19 +1,20 @@
-# Manifest verification — review-frames-v4 (24 Dec 2026)
+# Manifest verification — review-frames-v5 (24 Dec 2026)
 
 - Package files listed: 74 (+ this file = 75)
 - Frames: 63, all 1920x1080: True
 - Empty files: 0
-- Hook clip: hook-clip-v3.mp4 carried unchanged from v3 (Claude v29 PASS item 2), 13.000 s, 1920x1080, 30 fps, 390 frames, -14.2 LUFS, true peak -2.1 dBFS
-- Changed vs v3: 15 frames (shots 9, 10, 12, 15, 16, 24); 48 frames byte-identical to v3
+- Hook clip: hook-clip-v3.mp4 carried unchanged from v4 (Claude PASS), 13.000 s, 1920x1080, 30 fps, 390 frames, -14.2 LUFS, true peak -2.1 dBFS
+- Changed vs v4: 13 frames (shots 10, 15, 19, 23, 24); 50 frames byte-identical to v4
+- Carried byte-identical from v4: hook-clip-v3.mp4, script-v4.md, timings-hook-proof.md, contact-sheets/hook-clip-frames.jpg
 
 | File | Bytes | Dimensions | SHA-256 |
 |---|---:|---|---|
-| PREVIOUS-LEARNINGS-PROOF.md | 3358 |  | f74a64de9ed0b25702ad26beb14f2bea35745e4a1b933cd36a62ab47ed9b4971 |
-| README.md | 4950 |  | b67a7db009fc0f896a1b5a6b11cbdfffc438b1078ffb1a5ee13eb6276aa9e81d |
-| contact-sheets/contact-sheet-all-states.jpg | 3864642 | 2560x6364 | c1b9dd9b082162cf5b5dbeeea6c0f3c8c6ff605ac52b7080c860479f57c07189 |
-| contact-sheets/contact-sheet-end-states.jpg | 1649870 | 2560x2424 | 91536de5123a5411a4aac324c6e129c43a211deb578d9fbdf17fd9066e0eef73 |
+| PREVIOUS-LEARNINGS-PROOF.md | 4013 |  | 38dc40de990474900c9c0a59d0551ab7cc906c3e6d4375e1fe222f60a980b0a4 |
+| README.md | 5915 |  | 604bb4b5b98910be0ee6fab0dccb83fda16458bb655ed644331626c189d0531c |
+| contact-sheets/contact-sheet-all-states.jpg | 3837081 | 2560x6364 | 4423c92307a172eb693dc81debecbf86532d69dc8a161777092c21b8b1496a55 |
+| contact-sheets/contact-sheet-end-states.jpg | 1642947 | 2560x2424 | 36b8e5d94a73e9382cdd0069727764f4588d4e556b30c5850ccf726069e023f7 |
 | contact-sheets/hook-clip-frames.jpg | 533079 | 13440x1080 | 03c369b2eda31b0918f813ad8b9242fab13da5f959c5e767dd5d7ed21f49f826 |
-| frames-manifest.json | 24615 |  | deedaa97d9341d386c558152eea6df542b2ece35dfa2949950f644b050f1fc5e |
+| frames-manifest.json | 23956 |  | 4328623dc2126b3c58f8e5f0c73b863ed8bc73b64b2dec24bf538712e4a46076 |
 | frames/shot-01-end.jpg | 226852 | 1920x1080 | 351980de61fe213ebbc80c8d298cee690c62f730cd26a559f9fbe543998aa9d0 |
 | frames/shot-01-mid.jpg | 212953 | 1920x1080 | 819ef368b30fbe76b8e26ad180ea9b80bf4b8b22e097c34437c046bf0d466bb3 |
 | frames/shot-01-start.jpg | 180260 | 1920x1080 | 62f33f19bc6fa425aec428a77c08bfba3c4c841fda5d2744f1ca24e0ad20766d |
@@ -40,8 +41,8 @@
 | frames/shot-09-end.jpg | 343983 | 1920x1080 | f18e085cd11a1d0595664ed943a9ba91fe96758d3c21d0ada39beab88fde78d2 |
 | frames/shot-09-start.jpg | 241230 | 1920x1080 | a464103779904a343c6adff77033977cfd6ff38d5f8dfa22c60a6034bb7c6485 |
 | frames/shot-10-end.jpg | 311148 | 1920x1080 | d72496bd9e86e63e9f80c042b8fb280b9fd45b62e63e95f115aadcdf97436fbb |
-| frames/shot-10-mid.jpg | 224134 | 1920x1080 | e449c6dc1cfbcfc19c9a45305a885c1175e5ba86fb25b6a67f2848ceec007ba2 |
-| frames/shot-10-start.jpg | 162064 | 1920x1080 | dc2feb0cfd2797749c4693ca81a5da748c97a47329d85fd1d4bdd3c0cff515ee |
+| frames/shot-10-mid.jpg | 203709 | 1920x1080 | d75b897487b77a4d500bccc3c75787ebcaabce1dc3ff2a0c5b6e6501ac45630f |
+| frames/shot-10-start.jpg | 144165 | 1920x1080 | 1c4bb2953f7b9773a791c8fe27cb609511ac674a230cd1bae20183d27a07ccd6 |
 | frames/shot-11-end.jpg | 288123 | 1920x1080 | 8a1891ec577f20288cd5abbdf3bf504f9d01ad2965ec3683a3841c05cb6b9197 |
 | frames/shot-11-start.jpg | 194617 | 1920x1080 | ca39a03b712355698cad320d17388bb252d921e5c35b61b98efae86cea7604c9 |
 | frames/shot-12-end.jpg | 290117 | 1920x1080 | 12475ab376bd4b0f54e3926c57bc5da5d463a64d130b562fd8500be3f85e0241 |
@@ -50,9 +51,9 @@
 | frames/shot-13-start.jpg | 514259 | 1920x1080 | 85c0105d42c41274fba62a116df372ce4ab7808ac821785e041fb9c48ec84e28 |
 | frames/shot-14-end.jpg | 544053 | 1920x1080 | 285ac9751637155c355e7d232117b3efaed2a85a2a3dc69f97cafb0b41182300 |
 | frames/shot-14-start.jpg | 533332 | 1920x1080 | 758892807781bcb73220874f134f3409b1939cf5f685f29c68b35d26533784da |
-| frames/shot-15-end.jpg | 875795 | 1920x1080 | cd1a6edd7c27e370618dde0d6675d075607077c2621297e36479a2c9c2634172 |
-| frames/shot-15-mid.jpg | 881039 | 1920x1080 | 451d2983c52e311cb02b2de837ca0c31399e261035b2b2de68e3592c55347ac2 |
-| frames/shot-15-start.jpg | 875157 | 1920x1080 | d4fb572132262ccb40a5679734907daaf8c2a022c7b5e83dc3e5e7c1797bc4d6 |
+| frames/shot-15-end.jpg | 793667 | 1920x1080 | de327932564b997e25f6ab98ab52fcbfdb87002990f0ca61e5cc774a9c3159cd |
+| frames/shot-15-mid.jpg | 798684 | 1920x1080 | 72753a3312d90cc5f1871ce72e1be4bef5cbde7ebd1e289bfba4b268152ee8ef |
+| frames/shot-15-start.jpg | 792516 | 1920x1080 | 8447542e186c526ce55d99f0f52cdf812a4b59a38ca36afc9106728416331a48 |
 | frames/shot-16-end.jpg | 572101 | 1920x1080 | ec51911e7fcb3f0fcd2212077291e6f5187dece134a1050ddfdd266e7479e31c |
 | frames/shot-16-start.jpg | 567518 | 1920x1080 | 5fcfb2fdc61348047d3a006ced0c966485530a58eb3c4c79f995b446f51e9570 |
 | frames/shot-17-end.jpg | 382784 | 1920x1080 | 888d5831831f9253ba49d20014eb51332825934cafa95312f66f1296cb35907a |
@@ -60,9 +61,9 @@
 | frames/shot-17-start.jpg | 324633 | 1920x1080 | b7ae068fe95da73c976edeb573075007bf87a26e9eb25e6a1ecb07547789be97 |
 | frames/shot-18-end.jpg | 534780 | 1920x1080 | f5b21d03f0597c7638bb9ffa4dc8b113a00bb869aeb76072a7e0bbaf21c1172b |
 | frames/shot-18-start.jpg | 511355 | 1920x1080 | 52cb8429b82b4effb3bf57e618b7fca3727affb47e9e737348888fb8e43c24c1 |
-| frames/shot-19-end.jpg | 211223 | 1920x1080 | 7c529eeec811add6a00c7e75aa720bdc346eaf366f068d65ad5202ab8cc15fe8 |
-| frames/shot-19-mid.jpg | 188994 | 1920x1080 | d26ac5ea2e8eb4824df6593fa2e9ddec5aae668b94fba0732a09674946504f60 |
-| frames/shot-19-start.jpg | 148547 | 1920x1080 | e2900dca1c12d31d38bba8c27a96613e265f25aa56198688b91fca7bf14d9a0f |
+| frames/shot-19-end.jpg | 238594 | 1920x1080 | e623c0eeee9166ba5268a30a96f2475213b5bcf57de65120395bb26a435737f3 |
+| frames/shot-19-mid.jpg | 216806 | 1920x1080 | 081173039aabb7ff5514c89729a66d35e4e8a245042010f34cfc1662b857e38e |
+| frames/shot-19-start.jpg | 177454 | 1920x1080 | 06663dd46d510a98afde7d39bc5c59b3af45af9081478772ee64717899f7ed34 |
 | frames/shot-20-end.jpg | 305576 | 1920x1080 | 78b24dc90c85bad537ddde14f04aab5bd098bf92849acda5f73aab819f7f4682 |
 | frames/shot-20-mid.jpg | 304708 | 1920x1080 | 612d0d9efc60f4fe1739ea1032218e98192ec24d74834e978d19b59fd2bdf657 |
 | frames/shot-20-start.jpg | 272643 | 1920x1080 | b369cd780a19f0d41cbdfc925b5de66d15fc274c45fd071c800b1dc55a4a5046 |
@@ -72,13 +73,13 @@
 | frames/shot-22-end.jpg | 261239 | 1920x1080 | 9d79e05271bc1492d0794afdb112279b7f42efafa59458e1b40c5fe2033b6590 |
 | frames/shot-22-mid.jpg | 265902 | 1920x1080 | c0ac1300eec01aaf581fce89f22a178820cc01d6ef2995bf2e7eefbc8a5d0aec |
 | frames/shot-22-start.jpg | 226708 | 1920x1080 | 33dae73ad402e36e571a966120054045e99f9b1ef207543c334a219cfbc97355 |
-| frames/shot-23-end.jpg | 588238 | 1920x1080 | 34e7f4fd89a480aee40c2285fb8dcf715a936d9cebc926a6e61ead7bbe43434b |
-| frames/shot-23-start.jpg | 553513 | 1920x1080 | a1ffa1bf6d95669b0d5c45720d77f8f3a70079394ca758c78c09aa5e277dd997 |
-| frames/shot-24-end.jpg | 297271 | 1920x1080 | f58fa1137af1c7d75a58f99ac7ac07dcb6937ac02b405451b408811a4a480bd7 |
-| frames/shot-24-mid.jpg | 281180 | 1920x1080 | b1faf7363efe520a63f0da896ce267f40f38829c264d5114e2fcae9d51cd653d |
-| frames/shot-24-start.jpg | 223972 | 1920x1080 | 7455c3fbf1a7ed9e5c462ec1d1cbb94a7b31d24e3714dcc91022bf68c2127b2f |
+| frames/shot-23-end.jpg | 590438 | 1920x1080 | 937752a6e3d15b269836399a9da46cc4d307587163691d2d64ebb5e137b4aa06 |
+| frames/shot-23-start.jpg | 555826 | 1920x1080 | 13e02caf92ada3725f6c0c39a606aa29c4ce3200ddd441c6b502c8c5360a4b8f |
+| frames/shot-24-end.jpg | 298890 | 1920x1080 | e3c5c8aab872e00418fc5539698b90c8771f1d34c10d657e9f34dc35f764963a |
+| frames/shot-24-mid.jpg | 282318 | 1920x1080 | 221416c8fc1fd1601f778934387a2871206cf2d9cc532df485429d9f92a45a58 |
+| frames/shot-24-start.jpg | 225093 | 1920x1080 | 90b658595b203fa1408e52bac4c9b70611bd507bcd2aa5f25bbe2610ae530138 |
 | hook-clip-v3.mp4 | 5868072 |  | 38bc25c208bc4564ddeaa0a0d02b2118a6994dcb853912636c81ca8b5a80455e |
-| image-licence-list-v8.md | 14240 |  | f02a5484b4b6bb6ab4baef4acb344ccdb8c1b15199eddc276c2eb5ebbc5518c2 |
-| map-count-v4.md | 1381 |  | 1966292ccd5766f75cb4f788b83b4fa6a38bbda853d04760415e51befc6a911d |
+| image-licence-list-v9.md | 15869 |  | 7810ad3b6b5b38577925101f2945467b42022310551202341a15d256d9f15862 |
+| map-count-v5.md | 1484 |  | d5a75ac61bf5e09850a3233110be1e9cdfc0a00ee62b3bb886c7caa52f9e362c |
 | script-v4.md | 17071 |  | 748392e2ea864e038346619ed291ed15edff09ff2d53711cbe73ec0161f7b130 |
 | timings-hook-proof.md | 1176 |  | 187d4b7a063d2223beea803ee5e2c4365d8f3806f2819362af8f0f6e273dc86e |
