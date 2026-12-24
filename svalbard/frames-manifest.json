@@ -1,5 +1,5 @@
 {
- "package": "Svalbard build-for-review frames v5 \u2014 NOT picture lock",
+ "package": "Svalbard build-for-review frames v6 \u2014 NOT picture lock",
  "frames": [
   {
    "file": "frames/shot-01-start.jpg",
@@ -474,13 +474,13 @@
    "shot": 15,
    "state": "start",
    "sentence": "Its other town, Pyramiden, closed in 1998. Today a small staff keeps a hotel in the empty streets. Weak economics and a 1996 air crash that killed 141 people are among the reasons given. In July 2026, Barentsburg and Pyramiden together had 419 residents.",
-   "timing": "2:23.7 start, west frame, navy blobs + seam removed, sharpening eased",
+   "timing": "2:23.7 start, west frame, colour-matched scenes, uniform water, no straight seam",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 792516
+   "bytes": 746691
   },
   {
    "file": "frames/shot-15-mid.jpg",
@@ -493,7 +493,7 @@
     1920,
     1080
    ],
-   "bytes": 798684
+   "bytes": 753460
   },
   {
    "file": "frames/shot-15-end.jpg",
@@ -506,7 +506,7 @@
     1920,
     1080
    ],
-   "bytes": 793667
+   "bytes": 748269
   },
   {
    "file": "frames/shot-16-start.jpg",
@@ -604,39 +604,39 @@
    "shot": 19,
    "state": "start",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:23.8 lane not yet drawn, mainland land restored",
+   "timing": "3:23.8 lane not yet drawn, both ends clear margin",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 177454
+   "bytes": 174034
   },
   {
    "file": "frames/shot-19-mid.jpg",
    "shot": 19,
    "state": "mid",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:31.6 lane drawing south from Longyearbyen",
+   "timing": "3:31.6 lane drawing south, plate left of lane",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 216806
+   "bytes": 215290
   },
   {
    "file": "frames/shot-19-end.jpg",
    "shot": 19,
    "state": "end",
    "sentence": "Twin fibre cables carry that data south to the mainland \u2014 and in January 2022, one was damaged on the seabed. Traffic kept flowing on the second cable, and sabotage was never proven.",
-   "timing": "3:39.5 end, arrow head at Harstad, both ends ringed",
+   "timing": "3:39.5 end, arrow head at Harstad, ring clear of credit bar",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 238594
+   "bytes": 239249
   },
   {
    "file": "frames/shot-20-start.jpg",
@@ -786,13 +786,13 @@
    "shot": 24,
    "state": "start",
    "sentence": "Norway owns Svalbard. The contest is over who is present, who fishes, and how far Norway's control reaches. Subscribe for the next chokepoint.",
-   "timing": "4:43.8 closing view, whole zone + mainland in frame",
+   "timing": "4:43.8 closing view, stray leader deleted, label unchanged",
    "note": "",
    "size": [
     1920,
     1080
    ],
-   "bytes": 225093
+   "bytes": 224452
   },
   {
    "file": "frames/shot-24-mid.jpg",
@@ -805,7 +805,7 @@
     1920,
     1080
    ],
-   "bytes": 282318
+   "bytes": 281769
   },
   {
    "file": "frames/shot-24-end.jpg",
@@ -818,7 +818,7 @@
     1920,
     1080
    ],
-   "bytes": 298890
+   "bytes": 298344
   }
  ]
 }
