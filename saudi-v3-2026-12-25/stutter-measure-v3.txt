@@ -1,0 +1,34 @@
+saudi-houthis-review-480x270-v2.mp4
+ frames=10243 keyframes=41 duplicates(MAD=0)=37 nearstill(MAD<0.05)=5414
+ MAD mean=0.615 median=0.039 p95=3.232 p99=5.811 max=9.15
+ jumps(spike vs local median)=922 off-keyframe=903
+  @23s 3s MAD: min=0.000 median=0.032 max=3.492 nearstill=57/90
+  @45s 3s MAD: min=0.000 median=0.035 max=3.273 nearstill=51/90
+saudi-houthis-review-480x270-v3.mp4
+ frames=10243 keyframes=41 duplicates(MAD=0)=2 nearstill(MAD<0.05)=257
+ MAD mean=0.561 median=0.226 p95=2.784 p99=5.818 max=8.08
+ jumps(spike vs local median)=47 off-keyframe=25
+  @23s 3s MAD: min=0.008 median=0.231 max=1.664 nearstill=1/90
+  @45s 3s MAD: min=0.185 median=0.251 max=0.321 nearstill=0/90
+{
+ "saudi-houthis-review-480x270-v2.mp4": {
+  "frames": 10243,
+  "keyframes": 41,
+  "duplicates": 37,
+  "nearstill": 5414,
+  "mad_median": 0.039,
+  "mad_p95": 3.232,
+  "jumps": 922,
+  "jumps_off_keyframe": 903
+ },
+ "saudi-houthis-review-480x270-v3.mp4": {
+  "frames": 10243,
+  "keyframes": 41,
+  "duplicates": 2,
+  "nearstill": 257,
+  "mad_median": 0.226,
+  "mad_p95": 2.784,
+  "jumps": 47,
+  "jumps_off_keyframe": 25
+ }
+}
