@@ -1,0 +1,24 @@
+{
+ "file": "saudi-houthis-review-480x270-v6.mp4",
+ "frames": 10243,
+ "keyframes": 41,
+ "duplicates_MAD0": 3,
+ "nearstill_MADlt0.05": 450,
+ "mad_median": 0.222,
+ "mad_p95": 2.638,
+ "jumps": 584,
+ "jumps_off_keyframe": 565,
+ "win23s": {
+  "min": 0.01,
+  "median": 0.199,
+  "max": 1.672,
+  "nearstill": 1
+ },
+ "win45s": {
+  "min": 0.176,
+  "median": 0.254,
+  "max": 0.312,
+  "nearstill": 0
+ },
+ "note": "Jump count by this script counts 0.8s crossfade frames (local-median spike), NOT comparable to v3 jump method; duplicates/near-still/windows are the comparable figures. v5: duplicates 4, near-still 467, 23s 1/90, 45s 0/90. v6 duplicates 3 / near-still 450: re-encode variance; only shot39 marker moved vs v5, motion/zoom unchanged."
+}
