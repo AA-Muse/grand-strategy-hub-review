@@ -1,0 +1,33 @@
+{
+ "mix": {
+  "input_i": "-19.88",
+  "input_tp": "-2.23",
+  "input_lra": "4.50",
+  "input_thresh": "-30.45",
+  "output_i": "-15.12",
+  "output_tp": "-2.00",
+  "output_lra": "3.90",
+  "output_thresh": "-25.55",
+  "normalization_type": "dynamic",
+  "target_offset": "1.12"
+ },
+ "final": {
+  "input_i": "-14.12",
+  "input_tp": "-2.26",
+  "input_lra": "3.30",
+  "input_thresh": "-24.49",
+  "output_i": "-14.12",
+  "output_tp": "-2.10",
+  "output_lra": "3.50",
+  "output_thresh": "-24.44",
+  "normalization_type": "dynamic",
+  "target_offset": "0.12"
+ },
+ "gain_db_after_loudnorm": 1.3900000000000001,
+ "music": "Epic Journey - Yung Logos (verified YouTube Audio Library, claim-free), vol 0.16 sidechain-ducked, 10s tail fade",
+ "mix_fix": "asplit voice before ducking: [vo]asplit=2[vo_key][vo_mix]; sidechain key=vo_key, final mix=vo_mix",
+ "total_s": 341.463,
+ "wpm": 125.9,
+ "pain_end_s": 9.967,
+ "vo": "Magnus speed90, measured wpm (vo-timings-speed90.json)"
+}
